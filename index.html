@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiCAP - Save 25% on AI Inference Costs</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated gradient blobs -->
+    <div class="gradient-blob gradient-blob-1"></div>
+    <div class="gradient-blob gradient-blob-2"></div>
+    <div class="gradient-blob gradient-blob-3"></div>
+    <div class="gradient-blob gradient-blob-4"></div>
+
+    <!-- Navigation -->
+    <header class="border-b">
+        <div class="container-wrapper">
+            <nav class="nav">
+                <div class="nav-start">
+                    <a href="/" class="logo">
+                        <img src="assets/hicap-horizontal-black.png" alt="HiCAP" class="logo-dark">
+                        <img src="assets/hicap-horizontal-white.png" alt="HiCAP" class="logo-light">
+                    </a>
+                    <div class="nav-links">
+                        <a href="#features">Features</a>
+                        <a href="#how-it-works">How it works</a>
+                        <a href="https://docs.hicap.ai">Documentation</a>
+                        <a href="#pricing">Pricing</a>
+                    </div>
+                </div>
+                <div class="nav-end">
+                    <button class="theme-toggle" aria-label="Toggle theme">
+                        <svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                        <svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                    <a href="#get-started" class="btn btn-sm">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container-wrapper">
+            <div class="hero-content">
+                <div class="badge">
+                    <div class="badge-dot"></div>
+                    <span>Reserved compute capacity</span>
+                </div>
+
+                <h1 class="hero-heading">
+                    Run <span class="rotating-text" data-words='["OpenAI", "Anthropic", "Gemini", "Llama"]'></span>
+                </h1>
+
+                <p class="hero-tagline">
+                    Smarter. Cheaper. Faster.
+                </p>
+
+                <div class="shimmer-line"></div>
+
+                <div class="hero-actions">
+                    <a href="#get-started" class="btn btn-primary">
+                        Get Started
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                    <a href="https://docs.hicap.ai" class="btn btn-outline">
+                        View Documentation
+                    </a>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat">
+                        <div class="stat-value">25%</div>
+                        <div class="stat-label">Lower costs</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">60%</div>
+                        <div class="stat-label">Faster than PayG</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Predictable pricing</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Code Example -->
+            <div class="code-preview">
+                <div class="code-header">
+                    <div class="code-tabs">
+                        <button class="code-tab active">Anthropic</button>
+                        <button class="code-tab">OpenAI</button>
+                        <button class="code-tab">Google</button>
+                    </div>
+                    <button class="code-copy" aria-label="Copy code">
+                        Copy
+                    </button>
+                </div>
+                <div class="code-content">
+                    <pre><code><span class="token-keyword">import</span> <span class="token-class">Anthropic</span> <span class="token-keyword">from</span> <span class="token-string">'@anthropic-ai/sdk'</span>
+
+<span class="token-keyword">const</span> client = <span class="token-keyword">new</span> <span class="token-class">Anthropic</span>({
+  <span class="token-property">apiKey</span>: process.env.<span class="token-const">HICAP_API_KEY</span>,
+  <span class="token-property">baseURL</span>: <span class="token-string">'https://api.hicap.ai/v1'</span>,
+})
+
+<span class="token-keyword">const</span> response = <span class="token-keyword">await</span> client.messages.<span class="token-function">create</span>({
+  <span class="token-property">model</span>: <span class="token-string">'claude-3-5-sonnet-20241022'</span>,
+  <span class="token-property">max_tokens</span>: <span class="token-number">1024</span>,
+  <span class="token-property">messages</span>: [
+    { <span class="token-property">role</span>: <span class="token-string">'user'</span>, <span class="token-property">content</span>: <span class="token-string">'Hello, Claude!'</span> }
+  ],
+  <span class="token-comment">// Same API. 25% less cost.</span>
+})</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Getting Started (Steps) -->
+    <section class="section" id="how-it-works">
+        <div class="container-wrapper">
+            <div class="section-header">
+                <div class="section-badge">Getting started</div>
+                <h2 class="section-heading">Start saving in 3 steps</h2>
+                <p class="section-description">
+                    Switch to HiCAP and immediately cut your AI costs. No contracts, no commitments.
+                </p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Sign up and get your API key</h3>
+                        <p class="step-description">
+                            Create your account and grab your API key. Takes 30 seconds.
+                        </p>
+                        <div class="step-code">
+                            <code>export HICAP_API_KEY=hc_live_...</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Update your base URL</h3>
+                        <p class="step-description">
+                            Point your existing SDK to HiCAP. Works with OpenAI, Anthropic, and Google SDKs.
+                        </p>
+                        <div class="step-code">
+                            <code>baseURL: 'https://api.hicap.ai/v1'</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Watch your costs drop</h3>
+                        <p class="step-description">
+                            Same models, same performance, 25% less cost. Plus faster inference and predictable billing.
+                        </p>
+                        <div class="step-code">
+                            <code>✓ Savings: $2,500/month on average</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (How it Works) -->
+    <section class="section features-section" id="features">
+        <div class="container-wrapper">
+            <div class="section-header">
+                <div class="section-badge">How it works</div>
+                <h2 class="section-heading">Reserved capacity.<br>Pay-as-you-go pricing.</h2>
+                <p class="section-description">
+                    We buy reserved GPU capacity in bulk, then let you tap into it on-demand.<br>You get the speed of provisioned throughput at a fraction of the cost.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Up to 25% lower costs</h3>
+                    <p class="feature-description">
+                        Access the same models at a fraction of pay-as-you-go pricing through reserved GPU capacity.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">60% faster inference</h3>
+                    <p class="feature-description">
+                        Provisioned throughput means your requests skip the queue. No cold starts, no throttling.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">All major models</h3>
+                    <p class="feature-description">
+                        GPT-4o, Claude 3.5 Sonnet, Gemini 2.0 Flash—switch between providers with one line of code.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Switch models instantly</h3>
+                    <p class="feature-description">
+                        Swap between GPT-4, Claude, Gemini with one line. Test different models without rewriting code.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3h18v18H3zM21 9H3M21 15H3M12 3v18"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Predictable billing</h3>
+                    <p class="feature-description">
+                        Fixed monthly costs based on your usage tier. No surprises, no bill shock.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Drop-in replacement</h3>
+                    <p class="feature-description">
+                        Works with your existing SDKs. Update your base URL and you're live in 60 seconds.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" id="get-started">
+        <div class="container-wrapper">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2 class="cta-heading">Stop overpaying for AI inference</h2>
+                    <p class="cta-description">
+                        Join hundreds of developers saving 25% on their AI bills. Get started in minutes.
+                    </p>
+                </div>
+                <form class="cta-form">
+                    <input
+                        type="email"
+                        placeholder="Work email"
+                        class="input"
+                        required
+                    />
+                    <button type="submit" class="btn btn-primary">
+                        Start Saving Today
+                    </button>
+                </form>
+                <p class="cta-note">
+                    Free to start. No credit card required.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container-wrapper">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="footer-logo">
+                        <img src="assets/hicap-horizontal-black.png" alt="HiCAP" class="logo-dark">
+                        <img src="assets/hicap-horizontal-white.png" alt="HiCAP" class="logo-light">
+                    </a>
+                    <p class="footer-description">
+                        Save 25% on AI inference through reserved GPU capacity.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="https://docs.hicap.ai">Documentation</a>
+                        <a href="#how-it-works">How it works</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="/blog">Blog</a>
+                        <a href="/guides">Guides</a>
+                        <a href="/api">API Reference</a>
+                        <a href="/status">Status</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="/about">About</a>
+                        <a href="/careers">Careers</a>
+                        <a href="/contact">Contact</a>
+                        <a href="https://twitter.com/hicapai">Twitter</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="/privacy">Privacy</a>
+                        <a href="/terms">Terms</a>
+                        <a href="/security">Security</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 HiCAP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
